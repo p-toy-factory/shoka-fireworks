@@ -49,7 +49,7 @@ for (const locale of locales) {
 					elements.map((element) => getComputedStyle(element).marginBottom),
 				),
 			).toEqual(["9px", "9px", "9px", "9px"]);
-			await expect(page.locator("h2")).toHaveCount(4);
+			await expect(page.locator("h2")).toHaveCount(5);
 			await expectTextSize(page.locator("h2, h2 code"), "24px", "33.6px");
 			await expect(page.locator("h3#preview-title")).toHaveText(
 				messages[locale].playground.preview,
