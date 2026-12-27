@@ -10,11 +10,11 @@
 		"test:ui": "playwright test --ui"
 	},
 	"devDependencies": {
-		"@astrojs/check": "0.9.10",
-		"@playwright/test": "1.64.0",
-		"@types/node": "24.19.2",
-		"astro": "7.3.8",
-		"shiki": "4.5.0",
+		"@astrojs/check": "0.9.12",
+		"@playwright/test": "1.66.1",
+		"@types/node": "26.6.12",
+		"astro": "7.5.3",
+		"shiki": "4.8.2",
 		"typescript": "6.0.3"
 	}
 }

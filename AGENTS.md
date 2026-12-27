@@ -10,7 +10,7 @@ The docs routes are `/` (English), `/zh-CN/` (Simplified Chinese), `/zh-TW/` (Tr
 
 ## Setup and Commands
 
-Use Node.js `>=24.18.0 <25` and pnpm `>=11.9.0` (`pnpm@12.11.2` is specified by the project).
+Use Node.js `>=26.13.0` and pnpm `>=11.9.0` (`pnpm@12.31.0` is specified by the project).
 
 Install dependencies from the repository root:
 

@@ -37,10 +37,10 @@ call `cleanup()` when unmounting a component or disabling the effect.
 
 `fireworks(config?: FireworkConfig): () => void`
 
-| Option | Type | Default | Behavior |
-| --- | --- | --- | --- |
-| `colors?` | `string[]` | The 4 default pastel colors | CSS color strings for firework particles. Must include at least 1 color. |
-| `shouldPlayAnimation?` | `(event: MouseEvent) => boolean` | `() => true` | Triggered on every click. Return `false` to skip the firework for that click without interrupting active animations. |
+| Option                 | Type                             | Default                     | Behavior                                                                                                             |
+| ---------------------- | -------------------------------- | --------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| `colors?`              | `string[]`                       | The 4 default pastel colors | CSS color strings for firework particles. Must include at least 1 color.                                             |
+| `shouldPlayAnimation?` | `(event: MouseEvent) => boolean` | `() => true`                | Triggered on every click. Return `false` to skip the firework for that click without interrupting active animations. |
 
 An empty `colors` array throws a `RangeError`.
 
@@ -49,7 +49,7 @@ click and resize listeners.
 
 ## Local development
 
-Use Node.js `>=24.18.0 <25` and pnpm `>=11.9.0` (`pnpm@12.11.2` is specified by
+Use Node.js `>=26.13.0` and pnpm `>=11.9.0` (`pnpm@12.31.0` is specified by
 the project). Install dependencies from the repository root:
 
 ```sh
